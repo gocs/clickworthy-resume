@@ -11,6 +11,7 @@ https://github.com/typst/packages/blob/2da94b0f21174ae8366834332a6e44fd966de4dd/
   contacts: (),
   summary: "",
   theme-color: rgb("#26428b"),
+  link-color: rgb("#0645AD"),
   font: "New Computer Modern",
   font-size: 11pt,
   lang: "en",
@@ -39,7 +40,7 @@ https://github.com/typst/packages/blob/2da94b0f21174ae8366834332a6e44fd966de4dd/
   )
 
   show link: set text(
-    fill: rgb("#0645AD")
+    fill: rgb(link-color)
   )
   
   // Accent Color Styling

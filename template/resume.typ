@@ -17,6 +17,7 @@
 
 // Resume configuration
 #let theme = rgb("#26428b")
+#let linkcolor = rgb("#26428b")
 #let font = "New Computer Modern"
 #let fontSize = 11pt
 #let lang = "en"
@@ -34,6 +35,7 @@
   contacts: contacts,
   summary: summary,
   theme-color: theme,
+  link-color: linkcolor,
   font: font,
   font-size: fontSize,
   lang: lang,
